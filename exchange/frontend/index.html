@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Twilight — بازار پروژه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div>
+
+  <header class="navbar glass">
+    <a class="logo" href="#"><span class="logo-mark">GT</span><span>Golden<span class="gold">Twilight</span></span></a>
+    <nav>
+      <a href="#projects">پروژه‌ها</a><a href="#categories">دسته‌بندی‌ها</a><a href="#how">چطور کار می‌کند؟</a>
+    </nav>
+    <div class="nav-actions"><button class="ghost" id="loginBtn">ورود</button><button class="primary" id="registerBtn">ثبت‌نام</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> نسل جدید بازار فریلنسری</div>
+        <h1>ایده‌ات را به <em>واقعیت</em><br>تبدیل کن.</h1>
+        <p>پروژه‌ات را منتشر کن، متخصص مناسب را پیدا کن و با یک تجربه حرفه‌ای از صفر تا تحویل پیش برو.</p>
+        <div class="hero-buttons"><button class="primary big" id="startBtn">شروع یک پروژه <span>←</span></button><button class="text-btn" id="browseBtn">مشاهده پروژه‌ها</button></div>
+        <div class="stats"><div><b>۱۲K+</b><span>فریلنسر متخصص</span></div><div><b>۴.۸/۵</b><span>رضایت کاربران</span></div><div><b>۲۴K+</b><span>پروژه موفق</span></div></div>
+      </div>
+      <div class="palette-card">
+        <div class="palette-preview"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="palette-meta"><div><small>رنگ اصلی</small><strong>Golden Twilight</strong></div><div class="palette-icons">♡ &nbsp; 24.6K &nbsp; ◉ &nbsp; ···</div></div>
+      </div>
+    </section>
+
+    <section class="toolbar glass" id="projects">
+      <div><h2>پروژه‌های تازه</h2><p>فرصت‌های جدید را پیدا کن و پیشنهاد بده.</p></div>
+      <div class="search"><span>⌕</span><input id="searchInput" placeholder="جستجوی پروژه..." /><select id="category"><option value="">همه دسته‌ها</option><option>طراحی سایت</option><option>برنامه نویسی</option><option>UI/UX</option><option>اپلیکیشن</option></select></div>
+    </section>
+
+    <section class="project-grid" id="projectGrid"></section>
+
+    <section class="cta glass" id="how">
+      <div><span class="eyebrow"><span></span> حرفه‌ای‌تر از همیشه</div>
+      <h2>پروژه بعدی تو، همین‌جاست.</h2><p>یک حساب بساز و اولین پروژه‌ات را در کمتر از چند دقیقه منتشر کن.</p>
+      <button class="primary big" id="ctaBtn">ساخت حساب رایگان</button>
+    </section>
+  </main>
+
+  <div class="modal" id="modal">
+    <div class="modal-box glass"><button class="close" id="closeModal">×</button><h3 id="modalTitle">ورود به حساب</h3><form id="authForm"><input id="username" placeholder="نام کاربری" required><input id="email" type="email" placeholder="ایمیل"><input id="password" type="password" placeholder="رمز عبور" required><button class="primary" type="submit">ادامه</button></form><p id="authMessage"></p></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
